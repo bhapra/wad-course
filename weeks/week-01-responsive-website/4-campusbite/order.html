@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBite | Order</title>
+    <link rel="stylesheet" href="vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">CampusBite</a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a class="current" href="order.html">Order</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <h1>Order preview</h1>
+        <p>Choose a sample meal. Use fictional details. This form does not create or save orders.</p>
+        <form action="order.html" method="get">
+            <label for="student">Student name</label>
+            <input class="form-control" id="student" name="student" required>
+            <label for="item">Menu item</label>
+            <select class="form-control" id="item" name="item" required>
+                <option value="">Choose an item</option>
+                <option>Idli</option>
+                <option>Masala Dosa</option>
+                <option>Upma</option>
+                <option>Veg Meals</option>
+                <option>Veg Biryani</option>
+                <option>Curd Rice</option>
+            </select>
+            <div class="row">
+                <div class="col-md-6">
+                    <label for="quantity">Quantity</label>
+                    <input class="form-control" type="number" id="quantity" name="quantity" min="1" max="3" value="1" required>
+                </div>
+                <div class="col-md-6">
+                    <label for="pickup">Pickup time</label>
+                    <input class="form-control" type="time" id="pickup" name="pickup" min="08:00" max="15:00" required>
+                </div>
+            </div>
+            <label for="notes">Special instructions (optional)</label>
+            <textarea class="form-control" id="notes" name="notes" rows="3" maxlength="120"></textarea>
+            <button class="btn btn-success" type="submit">Preview order</button>
+            <button class="btn btn-secondary" type="reset">Clear</button>
+        </form>
+    </main>
+    <footer>
+        <p>CampusBite | WAD classroom demonstration | Week 1</p>
+    </footer>
+</body>
+</html>

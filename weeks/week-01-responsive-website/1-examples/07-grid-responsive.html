@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Day workshops</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .workshops {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 16px;
+        }
+        .card {
+            padding: 16px;
+            border: 1px solid #a6b9b6;
+            background-color: #f1f5f4;
+        }
+        @media (max-width: 900px) {
+            .workshops {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        @media (max-width: 600px) {
+            .workshops {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Choose a workshop</h1>
+    <p>Resize the browser to see the layout change.</p>
+    <div class="workshops">
+        <article class="card"><h2>HTML and CSS</h2><p>Lab 1 · 10 AM</p><p>30 seats</p></article>
+        <article class="card"><h2>Design Thinking</h2><p>Room 204 · 11:30 AM</p><p>40 seats</p></article>
+        <article class="card"><h2>Project Showcase</h2><p>Main Hall · 2 PM</p><p>80 seats</p></article>
+        <article class="card"><h2>Career Talk</h2><p>Main Hall · 3 PM</p><p>60 seats</p></article>
+        <article class="card"><h2>GitHub Basics</h2><p>Lab 2 · 10 AM</p><p>25 seats</p></article>
+        <article class="card"><h2>Poster Design</h2><p>Room 205 · 2 PM</p><p>35 seats</p></article>
+    </div>
+</body>
+</html>

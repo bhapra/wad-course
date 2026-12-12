@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Day navigation</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            background-color: #e0eeeb;
+            padding: 16px;
+        }
+        nav {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        .teams {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        .teams section {
+            border: 1px solid #aaa;
+            padding: 16px;
+            width: 220px;
+        }
+    </style>
+</head>
+<body>
+    <header class="topbar">
+        <h1>Tech Day</h1>
+        <nav>
+            <a href="01-html-structure.html">Home</a>
+            <a href="03-tables.html">Schedule</a>
+            <a href="04-forms.html">Register</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Meet the organising teams</h2>
+        <div class="teams">
+            <section><h3>Web Club</h3><p>Hands-on web workshop.</p></section>
+            <section><h3>Design Club</h3><p>UI and UX workshop.</p></section>
+            <section><h3>Project Club</h3><p>Student exhibition.</p></section>
+        </div>
+    </main>
+</body>
+</html>

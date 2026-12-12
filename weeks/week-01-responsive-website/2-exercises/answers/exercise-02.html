@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus sports fixtures</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            color: #24343a;
+        }
+        .topbar, nav {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 16px;
+        }
+        .topbar {
+            justify-content: space-between;
+            background-color: #e0eeeb;
+            padding: 16px;
+        }
+        .fixtures {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 16px;
+        }
+        article {
+            border: 1px solid #a6b9b6;
+            padding: 16px;
+        }
+        @media (max-width: 650px) {
+            .fixtures {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="topbar">
+        <h1>Campus Sports Meet</h1>
+        <nav><a href="#fixtures">Fixtures</a><a href="#rules">Rules</a></nav>
+    </header>
+    <main>
+        <h2 id="fixtures">Upcoming fixtures</h2>
+        <div class="fixtures">
+            <article><h3>Cricket</h3><p>CSE vs ECE</p><p>10 AM | Main ground</p></article>
+            <article><h3>Badminton</h3><p>IT vs CSE</p><p>11 AM | Indoor court</p></article>
+            <article><h3>Volleyball</h3><p>ECE vs ME</p><p>2 PM | Court 2</p></article>
+        </div>
+        <section id="rules">
+            <h2>Participation rules</h2>
+            <ul><li>Carry your college ID.</li>
+                <li>Report 15 minutes before the match.</li></ul>
+        </section>
+    </main>
+</body>
+</html>

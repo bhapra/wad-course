@@ -1,0 +1,129 @@
+/* Shared page appearance */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6f3;
+    color: #24343a;
+    margin: 0;
+}
+
+/* Shared header and navigation */
+.site-header {
+    background-color: #175b54;
+    color: white;
+    padding: 16px;
+}
+.header-inner {
+    max-width: 1060px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+.brand {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+}
+nav a:hover, nav a:focus, nav a.current {
+    text-decoration: underline;
+}
+
+/* Main content and home introduction */
+main {
+    padding: 28px 12px;
+}
+h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+h2 {
+    font-size: 22px;
+    margin-top: 16px;
+}
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    background-color: #e0eee8;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+.hero div {
+    flex: 1;
+}
+.hero img {
+    width: 36%;
+    height: auto;
+}
+
+/* Menu and information cards */
+.menu-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+}
+.card {
+    padding: 16px;
+    border: 1px solid #cbd6cf;
+}
+.card h2, .card h3 {
+    font-size: 20px;
+    margin-top: 0;
+}
+.price {
+    font-weight: bold;
+    color: #175b54;
+}
+.info-card {
+    margin-bottom: 16px;
+}
+
+/* Forms and footer */
+form {
+    background-color: white;
+    border: 1px solid #cbd6cf;
+    padding: 20px;
+    max-width: 680px;
+}
+.form-control {
+    margin-bottom: 14px;
+}
+label {
+    margin-bottom: 4px;
+}
+footer {
+    text-align: center;
+    padding: 16px;
+    border-top: 1px solid #cbd6cf;
+}
+
+/* Adapt to tablets and phones */
+@media (max-width: 900px) {
+    .menu-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+@media (max-width: 600px) {
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .hero img {
+        width: 100%;
+    }
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+}

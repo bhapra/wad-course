@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBite | Contact</title>
+    <link rel="stylesheet" href="vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">CampusBite</a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="order.html">Order</a>
+                <a class="current" href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <h1>Contact and feedback</h1>
+        <section>
+            <h2>Visit the canteen</h2>
+            <p>Sample location: Campus main block, ground floor.</p>
+            <p>Monday to Saturday, 8 AM to 3 PM.</p>
+        </section>
+        <h2>Feedback preview</h2>
+        <p>Use fictional information. Feedback is not sent anywhere.</p>
+        <form action="contact.html" method="get">
+            <label for="email">Email</label>
+            <input class="form-control" id="email" name="email" type="email" required>
+            <label for="topic">Topic</label>
+            <select class="form-control" id="topic" name="topic" required>
+                <option value="">Choose a topic</option>
+                <option>Food quality</option>
+                <option>Service</option>
+                <option>Other</option>
+            </select>
+            <label for="message">Your feedback</label>
+            <textarea class="form-control" id="message" name="message" rows="4" maxlength="200" required></textarea>
+            <button class="btn btn-success" type="submit">Preview feedback</button>
+            <button class="btn btn-secondary" type="reset">Clear</button>
+        </form>
+    </main>
+    <footer>
+        <p>CampusBite | WAD classroom demonstration | Week 1</p>
+    </footer>
+</body>
+</html>

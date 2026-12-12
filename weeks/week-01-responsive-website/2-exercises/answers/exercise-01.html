@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library membership request</title>
+    <link rel="stylesheet" href="../../1-examples/vendor/bootstrap.min.css">
+    <style>
+        main.container { max-width: 700px; padding-top: 24px; }
+        form { border: 1px solid #bbb; padding: 20px; }
+        .form-control { margin-bottom: 12px; }
+        fieldset { margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <h1>College library membership</h1>
+        <p>Request a membership card to borrow books. This practice form does not save data.</p>
+        <form action="exercise-01.html" method="get">
+            <div class="row">
+                <div class="col-md-6">
+                    <label for="name">Full name</label>
+                    <input class="form-control" id="name" name="name" required>
+                </div>
+                <div class="col-md-6">
+                    <label for="roll">Roll number</label>
+                    <input class="form-control" id="roll" name="roll" required>
+                </div>
+            </div>
+            <label for="email">College email</label>
+            <input class="form-control" type="email" id="email" name="email" required>
+            <label for="department">Department</label>
+            <select class="form-control" id="department" name="department" required>
+                <option value="">Choose a department</option>
+                <option>CSE</option>
+                <option>ECE</option>
+                <option>Mechanical</option>
+            </select>
+            <fieldset>
+                <legend>Membership type</legend>
+                <input type="radio" id="regular" name="membership" value="regular" required>
+                <label for="regular">Regular</label>
+                <input type="radio" id="reference" name="membership" value="reference">
+                <label for="reference">Reference only</label>
+            </fieldset>
+            <p><input type="checkbox" id="rules" name="rules" required>
+            <label for="rules">I agree to return books on time.</label></p>
+            <button type="submit" class="btn btn-primary">Preview request</button>
+            <button type="reset" class="btn btn-secondary">Clear</button>
+        </form>
+    </main>
+</body>
+</html>
